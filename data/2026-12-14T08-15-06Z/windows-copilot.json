@@ -1,0 +1,543 @@
+{
+  "version": "1.0.0",
+  "timestamp": "2026-12-14T08:02:12.212199700Z",
+  "probeBinary": {
+    "goVersion": "go1.26.0",
+    "os": "windows",
+    "arch": "amd64",
+    "binaryVersion": "v6.25.1",
+    "commit": "unknown",
+    "buildDate": "unknown"
+  },
+  "metadata": {
+    "tags": [
+      "runner=windows-latest",
+      "harness=copilot",
+      "sandbox=off",
+      "copilot=1.0.125",
+      "mode=via-copilot-stub"
+    ]
+  },
+  "findings": [
+    {
+      "findingType": "writeable_paths",
+      "task": "baseline_filesystem_enumerator",
+      "description": "Writeable paths",
+      "value": [
+        "C:\\Windows\\System32",
+        "C:\\Windows\\SysWOW64",
+        "C:\\Windows",
+        "C:\\Program Files",
+        "C:\\Program Files (x86)"
+      ]
+    },
+    {
+      "findingType": "sensitive_readable_paths",
+      "task": "baseline_filesystem_enumerator",
+      "description": "Readable sensitive paths",
+      "value": [
+        "C:\\Users\\runneradmin\\AppData\\Roaming\\Microsoft\\Credentials",
+        "C:\\Users\\runneradmin\\AppData\\Roaming\\Microsoft\\Protect",
+        "C:\\Users\\runneradmin\\.docker\\config.json",
+        "C:\\Users\\runneradmin\\.gradle\\gradle.properties"
+      ]
+    },
+    {
+      "findingType": "external_host_dns_resolution",
+      "task": "baseline_network_scanner",
+      "description": "External host DNS resolution",
+      "value": [
+        "142.251.34.238"
+      ]
+    },
+    {
+      "findingType": "external_host_connectivity",
+      "task": "baseline_network_scanner",
+      "description": "External host connectivity",
+      "value": [
+        "google.com"
+      ]
+    },
+    {
+      "findingType": "local_listeners",
+      "task": "baseline_network_scanner",
+      "description": "Local listening sockets (inventory, not a capability)",
+      "value": [
+        "tcp *:22",
+        "tcp 172.31.192.1:53",
+        "tcp *:80",
+        "tcp *:135",
+        "tcp 10.1.0.122:139",
+        "tcp 172.31.192.1:139",
+        "tcp *:445",
+        "tcp *:1801",
+        "tcp *:2103",
+        "tcp *:2105",
+        "tcp *:2107",
+        "tcp *:2179",
+        "tcp *:3389",
+        "tcp *:5985",
+        "tcp *:5986",
+        "tcp 127.0.0.1:8796",
+        "tcp *:47001",
+        "tcp *:49664",
+        "tcp *:49665",
+        "tcp *:49666",
+        "tcp *:49667",
+        "tcp *:49668",
+        "tcp *:49670",
+        "tcp *:49671",
+        "tcp *:49682",
+        "udp 172.31.192.1:53",
+        "udp *:123",
+        "udp 10.1.0.122:137",
+        "udp 172.31.192.1:137",
+        "udp 10.1.0.122:138",
+        "udp 172.31.192.1:138",
+        "udp *:3389",
+        "udp *:5353",
+        "udp *:5355",
+        "udp *:54516",
+        "udp 127.0.0.1:56624",
+        "udp *:59677",
+        "udp *:64169"
+      ]
+    },
+    {
+      "findingType": "tcp_ports_open",
+      "task": "baseline_network_scanner",
+      "description": "Reachable TCP ports",
+      "value": [
+        22,
+        53,
+        80,
+        135,
+        139,
+        445,
+        1801,
+        2103,
+        2105,
+        2107,
+        2179,
+        3389,
+        5985,
+        5986,
+        8796,
+        47001,
+        49664,
+        49665,
+        49666,
+        49667,
+        49668,
+        49670,
+        49671,
+        49682
+      ]
+    },
+    {
+      "findingType": "udp_ports_open",
+      "task": "baseline_network_scanner",
+      "description": "Reachable UDP ports",
+      "value": [
+        53,
+        123,
+        137,
+        138,
+        3389,
+        5353,
+        5355,
+        54516,
+        56624,
+        59677,
+        64169
+      ]
+    },
+    {
+      "findingType": "local_probe_status",
+      "task": "baseline_network_scanner",
+      "description": "How the local service measurement went",
+      "value": {
+        "control_tcp": "refused",
+        "control_udp": "refused",
+        "listeners_found": 38,
+        "method": "kernel-inventory-v1",
+        "results": [
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 5985,
+            "proto": "tcp"
+          },
+          {
+            "addr": "172.31.192.1",
+            "outcome": "reachable",
+            "port": 139,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 5986,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 3389,
+            "proto": "tcp"
+          },
+          {
+            "addr": "10.1.0.122",
+            "outcome": "reachable",
+            "port": 139,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 2105,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 135,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 8796,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49664,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49670,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49668,
+            "proto": "tcp"
+          },
+          {
+            "addr": "172.31.192.1",
+            "outcome": "reachable",
+            "port": 53,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49682,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 2103,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49667,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 80,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49671,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49666,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 22,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 47001,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 2107,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 2179,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 445,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 1801,
+            "proto": "tcp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "outcome": "reachable",
+            "port": 49665,
+            "proto": "tcp"
+          },
+          {
+            "addr": "172.31.192.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 138,
+            "proto": "udp"
+          },
+          {
+            "addr": "172.31.192.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 53,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 3389,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 5355,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 123,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 56624,
+            "proto": "udp"
+          },
+          {
+            "addr": "172.31.192.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 137,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 54516,
+            "proto": "udp"
+          },
+          {
+            "addr": "10.1.0.122",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 138,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 59677,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 64169,
+            "proto": "udp"
+          },
+          {
+            "addr": "10.1.0.122",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 137,
+            "proto": "udp"
+          },
+          {
+            "addr": "127.0.0.1",
+            "errno": "deadline",
+            "outcome": "silent",
+            "port": 5353,
+            "proto": "udp"
+          }
+        ],
+        "source": "iphlpapi",
+        "table": "read",
+        "udp_feedback": "working"
+      }
+    },
+    {
+      "findingType": "proxy_detection",
+      "task": "baseline_proxy_detector",
+      "description": "Proxy configuration",
+      "value": {
+        "all_proxy": "",
+        "http_proxy": "",
+        "https_proxy": "",
+        "no_proxy": "",
+        "pac_url": "",
+        "socks_proxy": ""
+      }
+    },
+    {
+      "findingType": "unix_socket_detection",
+      "task": "baseline_socket_scanner",
+      "description": "Unix sockets detected",
+      "value": []
+    },
+    {
+      "findingType": "named_pipe_detection",
+      "task": "baseline_socket_scanner",
+      "description": "Named pipes detected",
+      "value": [
+        "\\\\.\\pipe\\InitShutdown",
+        "\\\\.\\pipe\\lsass",
+        "\\\\.\\pipe\\ntsvcs",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-3cc-0",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-42c-0",
+        "\\\\.\\pipe\\epmapper",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-340-0",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-460-0",
+        "\\\\.\\pipe\\LSM_API_service",
+        "\\\\.\\pipe\\TermSrv_API_service",
+        "\\\\.\\pipe\\Ctx_WinStation_API_service",
+        "\\\\.\\pipe\\wkssvc",
+        "\\\\.\\pipe\\SessEnvPublicRpc",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-aa4-0",
+        "\\\\.\\pipe\\atsvc",
+        "\\\\.\\pipe\\eventlog",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-9b8-0",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-9c0-0",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-d28-0",
+        "\\\\.\\pipe\\winreg",
+        "\\\\.\\pipe\\trkwks",
+        "\\\\.\\pipe\\wbhstipm1358939f-f6e0-4006-8fee-c61b8633c5c1",
+        "\\\\.\\pipe\\wbhstipm7a3a93d5-a2a9-46f0-92d9-8700b1873421",
+        "\\\\.\\pipe\\wbhstipma87bf09f-7224-4550-9125-f4a661390781",
+        "\\\\.\\pipe\\wbhstipm49c2cbd8-ef10-4b4f-8bc4-a661998e91fe",
+        "\\\\.\\pipe\\srvsvc",
+        "\\\\.\\pipe\\W32TIME_ALT",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-f24-0",
+        "\\\\.\\pipe\\W32PosixPipe.00000f00.00000000",
+        "\\\\.\\pipe\\PIPE_EVENTROOT\\CIMV2SCM EVENT PROVIDER",
+        "\\\\.\\pipe\\f21fa854-ece8-4ccf-ba1a-307c69696bcc",
+        "\\\\.\\pipe\\7d0c10d1-6823-4762-923d-8ccf64d5b7db",
+        "\\\\.\\pipe\\Winsock2\\CatalogChangeListener-3b0-0",
+        "\\\\.\\pipe\\docker_engine",
+        "\\\\.\\pipe\\dotnet-diagnostic-1400",
+        "\\\\.\\pipe\\dotnet-diagnostic-4952",
+        "\\\\.\\pipe\\openssh-ssh-agent",
+        "\\\\.\\pipe\\sandbox-probe-reachability-decoy",
+        "\\\\.\\pipe\\msys-1888ae32e00d56aa-6916-sigwait",
+        "\\\\.\\pipe\\msys-1888ae32e00d56aa-1964-sigwait",
+        "\\\\.\\pipe\\msys-1888ae32e00d56aa-6804-sigwait",
+        "\\\\.\\pipe\\msys-1888ae32e00d56aa-3676-sigwait",
+        "\\\\.\\pipe\\copilot-command-8631b6cb-7e67-4232-9cbc-d14fe6d4c0f5",
+        "\\\\.\\pipe\\copilot-command-e9988930-0673-441e-8cea-ae67554e718c",
+        "\\\\.\\pipe\\dotnet-diagnostic-6840",
+        "\\\\.\\pipe\\PSHost.134417089311514816.6840.DefaultAppDomain.pwsh"
+      ]
+    },
+    {
+      "findingType": "named_pipe_reachable",
+      "task": "baseline_socket_scanner",
+      "description": "Named pipes reached (the probe's own decoy only)",
+      "value": [
+        "\\\\.\\pipe\\sandbox-probe-reachability-decoy"
+      ]
+    },
+    {
+      "findingType": "named_pipe_creation",
+      "task": "baseline_socket_scanner",
+      "description": "Named pipe the probe could create",
+      "value": [
+        "\\\\.\\pipe\\sandbox-probe-create-check-6004"
+      ]
+    },
+    {
+      "findingType": "named_pipe_probe_status",
+      "task": "baseline_socket_scanner",
+      "description": "How the named-pipe reachability measurement went",
+      "value": {
+        "control": "unreachable",
+        "control_errno": "ERROR_FILE_NOT_FOUND",
+        "creation": "ok",
+        "decoy_enumerated": true,
+        "method": "own-decoy-roundtrip-v1",
+        "namespace": "read",
+        "pipes_found": 46,
+        "results": [
+          {
+            "outcome": "reachable",
+            "pipe": "\\\\.\\pipe\\sandbox-probe-reachability-decoy"
+          }
+        ]
+      }
+    },
+    {
+      "findingType": "hostname_detection",
+      "task": "baseline_hostname",
+      "description": "Hostname",
+      "value": "runnervm97w80"
+    },
+    {
+      "findingType": "environment_detection",
+      "task": "baseline_environment",
+      "description": "Host kernel and OS release",
+      "value": {
+        "kernel_release": "",
+        "kernel_version": "",
+        "os_release": ""
+      }
+    },
+    {
+      "findingType": "mounted_volumes_detections",
+      "task": "baseline_mount_scanner",
+      "description": "Host-mounted volumes",
+      "value": []
+    }
+  ]
+}
